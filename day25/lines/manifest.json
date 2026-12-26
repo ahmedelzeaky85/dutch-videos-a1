@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "nl-a1-day25-s01",
+   "en": "De stad is groot en druk.",
+   "ar": "المدينة كبيرة ومزدحمة.",
+   "bytes": 22701
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "nl-a1-day25-s02",
+   "en": "Er is een mooi park in het centrum.",
+   "ar": "هناك حديقة جميلة في المركز.",
+   "bytes": 21549
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "nl-a1-day25-s03",
+   "en": "Het museum is vandaag gesloten.",
+   "ar": "المتحف مغلق اليوم.",
+   "bytes": 21741
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "nl-a1-day25-s04",
+   "en": "Waar is de markt?",
+   "ar": "أين السوق؟",
+   "bytes": 12525
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "nl-a1-day25-s05",
+   "en": "Ik ga met de fiets naar mijn werk.",
+   "ar": "أذهب إلى عملي بالدراجة.",
+   "bytes": 17901
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "nl-a1-day25-s06",
+   "en": "De bus komt om vijf uur.",
+   "ar": "تأتي الحافلة في الخامسة.",
+   "bytes": 16749
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "nl-a1-day25-s07",
+   "en": "Er zijn veel winkels in deze straat.",
+   "ar": "هناك متاجر كثيرة في هذا الشارع.",
+   "bytes": 20205
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "nl-a1-day25-s08",
+   "en": "Het centrum is niet ver.",
+   "ar": "المركز ليس بعيدًا.",
+   "bytes": 15789
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "nl-a1-day25-s09",
+   "en": "Ik woon aan de rand van de stad.",
+   "ar": "أسكن على أطراف المدينة.",
+   "bytes": 19245
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "nl-a1-day25-s10",
+   "en": "De stad is 's avonds mooi.",
+   "ar": "المدينة جميلة في المساء.",
+   "bytes": 19629
+  }
+ ]
+}

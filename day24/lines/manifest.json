@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 24,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "nl-a1-day24-s01",
+   "en": "Kom binnen, alsjeblieft.",
+   "ar": "تفضل بالدخول.",
+   "bytes": 16941
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "nl-a1-day24-s02",
+   "en": "Wat fijn dat je er bent.",
+   "ar": "كم يسعدني حضورك.",
+   "bytes": 14829
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "nl-a1-day24-s03",
+   "en": "Gaat u zitten.",
+   "ar": "تفضل بالجلوس.",
+   "bytes": 10221
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "nl-a1-day24-s04",
+   "en": "Wil je iets drinken?",
+   "ar": "هل تريد أن تشرب شيئًا؟",
+   "bytes": 11565
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "nl-a1-day24-s05",
+   "en": "Ik blijf niet lang.",
+   "ar": "لن أبقى طويلًا.",
+   "bytes": 11949
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "nl-a1-day24-s06",
+   "en": "Het is gezellig hier.",
+   "ar": "الجو لطيف هنا.",
+   "bytes": 12525
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "nl-a1-day24-s07",
+   "en": "Bedankt voor de uitnodiging.",
+   "ar": "شكرًا على الدعوة.",
+   "bytes": 15405
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "nl-a1-day24-s08",
+   "en": "Ik moet nu gaan.",
+   "ar": "يجب أن أذهب الآن.",
+   "bytes": 12909
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "nl-a1-day24-s09",
+   "en": "Tot de volgende keer.",
+   "ar": "إلى المرة القادمة.",
+   "bytes": 12525
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "nl-a1-day24-s10",
+   "en": "Doe de groeten aan je familie.",
+   "ar": "بلّغ تحياتي لعائلتك.",
+   "bytes": 15405
+  }
+ ]
+}

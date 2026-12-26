@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "nl-a1-day26-s01",
+   "en": "In de zomer is het warm.",
+   "ar": "في الصيف يكون الجو حارًا.",
+   "bytes": 17709
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "nl-a1-day26-s02",
+   "en": "Wij zwemmen in het meer.",
+   "ar": "نسبح في البحيرة.",
+   "bytes": 15981
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "nl-a1-day26-s03",
+   "en": "De dagen zijn lang.",
+   "ar": "الأيام طويلة.",
+   "bytes": 15405
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "nl-a1-day26-s04",
+   "en": "In de winter wordt het vroeg donker.",
+   "ar": "في الشتاء يظلم الجو مبكرًا.",
+   "bytes": 21165
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "nl-a1-day26-s05",
+   "en": "Het vriest vannacht.",
+   "ar": "الجو متجمد الليلة.",
+   "bytes": 14061
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "nl-a1-day26-s06",
+   "en": "Ik houd van de lente.",
+   "ar": "أحب الربيع.",
+   "bytes": 15789
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "nl-a1-day26-s07",
+   "en": "In de herfst waait het veel.",
+   "ar": "في الخريف تهب الرياح كثيرًا.",
+   "bytes": 17901
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "nl-a1-day26-s08",
+   "en": "Wij drinken thee als het koud is.",
+   "ar": "نشرب الشاي عندما يكون الجو باردًا.",
+   "bytes": 22125
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "nl-a1-day26-s09",
+   "en": "De kinderen spelen in de sneeuw.",
+   "ar": "يلعب الأطفال في الثلج.",
+   "bytes": 22125
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "nl-a1-day26-s10",
+   "en": "Het weer verandert snel.",
+   "ar": "الطقس يتغير بسرعة.",
+   "bytes": 16749
+  }
+ ]
+}
