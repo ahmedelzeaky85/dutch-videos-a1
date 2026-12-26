@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "nl-a1-day19-s01",
+   "en": "Mag ik uw nummer?",
+   "ar": "هل يمكنني الحصول على رقمك؟",
+   "bytes": 13485
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "nl-a1-day19-s02",
+   "en": "Ik bel u vanavond.",
+   "ar": "سأتصل بك مساءً.",
+   "bytes": 14061
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "nl-a1-day19-s03",
+   "en": "Neem op, alsjeblieft.",
+   "ar": "أجب من فضلك.",
+   "bytes": 15789
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "nl-a1-day19-s04",
+   "en": "Ik kan je niet verstaan.",
+   "ar": "لا أستطيع سماعك.",
+   "bytes": 14445
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "nl-a1-day19-s05",
+   "en": "De verbinding is slecht.",
+   "ar": "الاتصال سيئ.",
+   "bytes": 15405
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "nl-a1-day19-s06",
+   "en": "Wacht even, alstublieft.",
+   "ar": "انتظر لحظة من فضلك.",
+   "bytes": 13485
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "nl-a1-day19-s07",
+   "en": "Ik stuur je een bericht.",
+   "ar": "سأرسل لك رسالة.",
+   "bytes": 12525
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "nl-a1-day19-s08",
+   "en": "Mijn telefoon is leeg.",
+   "ar": "بطارية هاتفي فارغة.",
+   "bytes": 15021
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "nl-a1-day19-s09",
+   "en": "Bel me terug.",
+   "ar": "اتصل بي مرة أخرى.",
+   "bytes": 10989
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "nl-a1-day19-s10",
+   "en": "Tot straks aan de telefoon.",
+   "ar": "إلى وقت لاحق على الهاتف.",
+   "bytes": 15789
+  }
+ ]
+}

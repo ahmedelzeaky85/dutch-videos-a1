@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "nl-a1-day18-s01",
+   "en": "Waar is de bank?",
+   "ar": "أين البنك؟",
+   "bytes": 12141
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "nl-a1-day18-s02",
+   "en": "Ik wil geld opnemen.",
+   "ar": "أريد سحب نقود.",
+   "bytes": 15021
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "nl-a1-day18-s03",
+   "en": "Heeft u een rekening?",
+   "ar": "هل لديك حساب؟",
+   "bytes": 13485
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "nl-a1-day18-s04",
+   "en": "Ik open een nieuwe rekening.",
+   "ar": "أفتح حسابًا جديدًا.",
+   "bytes": 17709
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "nl-a1-day18-s05",
+   "en": "Hoeveel kost het per maand?",
+   "ar": "كم يكلف شهريًا؟",
+   "bytes": 15021
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "nl-a1-day18-s06",
+   "en": "Ik betaal contant.",
+   "ar": "أدفع نقدًا.",
+   "bytes": 13485
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "nl-a1-day18-s07",
+   "en": "Mijn salaris komt morgen.",
+   "ar": "راتبي يصل غدًا.",
+   "bytes": 17709
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "nl-a1-day18-s08",
+   "en": "Dat is te veel geld.",
+   "ar": "هذا مبلغ كبير.",
+   "bytes": 15021
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "nl-a1-day18-s09",
+   "en": "Ik spaar elke maand.",
+   "ar": "أدخر كل شهر.",
+   "bytes": 14445
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "nl-a1-day18-s10",
+   "en": "Hier is uw bon.",
+   "ar": "هذه فاتورتك.",
+   "bytes": 10605
+  }
+ ]
+}
