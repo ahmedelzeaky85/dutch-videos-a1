@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "nl-a1-day16-s01",
+   "en": "Ik heb hoofdpijn.",
+   "ar": "أشعر بصداع.",
+   "bytes": 13869
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "nl-a1-day16-s02",
+   "en": "Mijn keel doet pijn.",
+   "ar": "حلقي يؤلمني.",
+   "bytes": 14829
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "nl-a1-day16-s03",
+   "en": "Mijn handen zijn koud.",
+   "ar": "يداي باردتان.",
+   "bytes": 16749
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "nl-a1-day16-s04",
+   "en": "Hij heeft een blauw oog.",
+   "ar": "لديه عين مضرجة.",
+   "bytes": 14061
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "nl-a1-day16-s05",
+   "en": "Was je handen, alstublieft.",
+   "ar": "اغسل يديك من فضلك.",
+   "bytes": 17709
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "nl-a1-day16-s06",
+   "en": "Ik ben moe en slap.",
+   "ar": "أنا متعب وضعيف.",
+   "bytes": 19245
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "nl-a1-day16-s07",
+   "en": "Zij heeft mooie ogen.",
+   "ar": "لديها عينان جميلتان.",
+   "bytes": 16749
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "nl-a1-day16-s08",
+   "en": "Mijn rug is stijf.",
+   "ar": "ظهري متصلب.",
+   "bytes": 13485
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "nl-a1-day16-s09",
+   "en": "Ik voel me niet goed.",
+   "ar": "لا أشعر أنني بخير.",
+   "bytes": 14445
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "nl-a1-day16-s10",
+   "en": "Rust maar even uit.",
+   "ar": "استرح قليلًا.",
+   "bytes": 13485
+  }
+ ]
+}
