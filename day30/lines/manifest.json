@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "nl-a1-day30-s01",
+   "en": "Ik heb veel geleerd dit niveau.",
+   "ar": "تعلمت الكثير في هذا المستوى.",
+   "bytes": 19821
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "nl-a1-day30-s02",
+   "en": "Ik kan mij nu voorstellen.",
+   "ar": "أستطيع الآن أن أعرّف بنفسي.",
+   "bytes": 15021
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "nl-a1-day30-s03",
+   "en": "Ik begrijp de vraag.",
+   "ar": "أفهم السؤال.",
+   "bytes": 14061
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "nl-a1-day30-s04",
+   "en": "Kunt u dat herhalen?",
+   "ar": "هل يمكنك تكرار ذلك؟",
+   "bytes": 14829
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "nl-a1-day30-s05",
+   "en": "Spreekt u Engels?",
+   "ar": "هل تتحدث الإنجليزية؟",
+   "bytes": 13869
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "nl-a1-day30-s06",
+   "en": "Ik spreek nog niet goed Nederlands.",
+   "ar": "لا أتحدث الهولندية جيدًا بعد.",
+   "bytes": 21741
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "nl-a1-day30-s07",
+   "en": "Ik oefen elke dag.",
+   "ar": "أتدرب كل يوم.",
+   "bytes": 16365
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "nl-a1-day30-s08",
+   "en": "Het gaat steeds beter.",
+   "ar": "يتحسن الأمر شيئًا فشيئًا.",
+   "bytes": 15789
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "nl-a1-day30-s09",
+   "en": "Dank u voor de lessen.",
+   "ar": "شكرًا على الدروس.",
+   "bytes": 14445
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "nl-a1-day30-s10",
+   "en": "Tot het volgende niveau!",
+   "ar": "إلى المستوى القادم!",
+   "bytes": 13485
+  }
+ ]
+}

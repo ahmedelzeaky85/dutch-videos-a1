@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "nl-a1-day29-s01",
+   "en": "Heb je tijd op maandag?",
+   "ar": "هل لديك وقت يوم الاثنين؟",
+   "bytes": 15981
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "nl-a1-day29-s02",
+   "en": "Laten we om drie uur afspreken.",
+   "ar": "لنتواعد في الثالثة.",
+   "bytes": 17901
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "nl-a1-day29-s03",
+   "en": "Dat komt mij niet goed uit.",
+   "ar": "هذا لا يناسبني.",
+   "bytes": 16941
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "nl-a1-day29-s04",
+   "en": "Kan het later?",
+   "ar": "هل يمكن أن يكون لاحقًا؟",
+   "bytes": 10989
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "nl-a1-day29-s05",
+   "en": "Ik ben om vier uur vrij.",
+   "ar": "أكون متفرغًا في الرابعة.",
+   "bytes": 16365
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "nl-a1-day29-s06",
+   "en": "Ik ben iets te laat.",
+   "ar": "سأتأخر قليلًا.",
+   "bytes": 17325
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "nl-a1-day29-s07",
+   "en": "Sorry, ik moet afzeggen.",
+   "ar": "آسف، يجب أن ألغي.",
+   "bytes": 18669
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "nl-a1-day29-s08",
+   "en": "Laten we het verplaatsen.",
+   "ar": "لنؤجلها.",
+   "bytes": 16365
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "nl-a1-day29-s09",
+   "en": "Tot maandag dan.",
+   "ar": "إلى الاثنين إذن.",
+   "bytes": 12141
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "nl-a1-day29-s10",
+   "en": "Stuur mij even een berichtje.",
+   "ar": "أرسل لي رسالة قصيرة.",
+   "bytes": 17901
+  }
+ ]
+}
