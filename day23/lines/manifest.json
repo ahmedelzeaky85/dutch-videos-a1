@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "nl-a1-day23-s01",
+   "en": "Ik maak de keuken schoon.",
+   "ar": "أنظف المطبخ.",
+   "bytes": 16365
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "nl-a1-day23-s02",
+   "en": "Waar is de stofzuiger?",
+   "ar": "أين المكنسة الكهربائية؟",
+   "bytes": 13869
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "nl-a1-day23-s03",
+   "en": "De vaat moet nog gedaan worden.",
+   "ar": "لا تزال الأطباق بحاجة إلى غسل.",
+   "bytes": 17901
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "nl-a1-day23-s04",
+   "en": "Ik was de kleren op zaterdag.",
+   "ar": "أغسل الملابس يوم السبت.",
+   "bytes": 20589
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "nl-a1-day23-s05",
+   "en": "Doe het raam open.",
+   "ar": "افتح النافذة.",
+   "bytes": 14445
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "nl-a1-day23-s06",
+   "en": "Het huis is nu netjes.",
+   "ar": "البيت مرتب الآن.",
+   "bytes": 13485
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "nl-a1-day23-s07",
+   "en": "Kun je mij helpen?",
+   "ar": "هل يمكنك مساعدتي؟",
+   "bytes": 13869
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "nl-a1-day23-s08",
+   "en": "De vloer is nat.",
+   "ar": "الأرضية مبللة.",
+   "bytes": 14445
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "nl-a1-day23-s09",
+   "en": "We hebben geen zeep meer.",
+   "ar": "لم يبق لدينا صابون.",
+   "bytes": 15021
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "nl-a1-day23-s10",
+   "en": "Het ruikt fris.",
+   "ar": "الرائحة منعشة.",
+   "bytes": 12141
+  }
+ ]
+}
