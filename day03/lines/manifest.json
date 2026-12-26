@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "nl-a1-day03-s01",
+   "en": "Ik ben student.",
+   "ar": "أنا طالب.",
+   "bytes": 12141
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "nl-a1-day03-s02",
+   "en": "Ik kom uit Egypte.",
+   "ar": "أنا من مصر.",
+   "bytes": 13101
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "nl-a1-day03-s03",
+   "en": "Ik woon in Amsterdam.",
+   "ar": "أسكن في أمستردام.",
+   "bytes": 14829
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "nl-a1-day03-s04",
+   "en": "Ik spreek een beetje Nederlands.",
+   "ar": "أتحدث الهولندية قليلًا.",
+   "bytes": 19821
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "nl-a1-day03-s05",
+   "en": "Ik leer Nederlands.",
+   "ar": "أتعلم الهولندية.",
+   "bytes": 14061
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "nl-a1-day03-s06",
+   "en": "Dit is mijn vriend.",
+   "ar": "هذا صديقي.",
+   "bytes": 12909
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "nl-a1-day03-s07",
+   "en": "Hij komt uit Turkije.",
+   "ar": "هو من تركيا.",
+   "bytes": 13869
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "nl-a1-day03-s08",
+   "en": "Aangenaam.",
+   "ar": "تشرفنا.",
+   "bytes": 10029
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "nl-a1-day03-s09",
+   "en": "Waar kom jij vandaan?",
+   "ar": "من أين أنت؟",
+   "bytes": 13869
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "nl-a1-day03-s10",
+   "en": "Ik ben zesentwintig jaar oud.",
+   "ar": "عمري ستة وعشرون سنة.",
+   "bytes": 19821
+  }
+ ]
+}

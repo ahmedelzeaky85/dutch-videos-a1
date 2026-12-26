@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "nl-a1-day04-s01",
+   "en": "Dit is mijn moeder.",
+   "ar": "هذه أمي.",
+   "bytes": 14445
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "nl-a1-day04-s02",
+   "en": "Dit is mijn vader.",
+   "ar": "هذا أبي.",
+   "bytes": 13485
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "nl-a1-day04-s03",
+   "en": "Ik heb een zus.",
+   "ar": "لدي أخت.",
+   "bytes": 12141
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "nl-a1-day04-s04",
+   "en": "Mijn broer woont in Caïro.",
+   "ar": "أخي يسكن في القاهرة.",
+   "bytes": 16941
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "nl-a1-day04-s05",
+   "en": "Mijn ouders wonen samen.",
+   "ar": "والداي يعيشان معًا.",
+   "bytes": 18285
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "nl-a1-day04-s06",
+   "en": "Heeft u kinderen?",
+   "ar": "هل لديك أطفال؟",
+   "bytes": 12525
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "nl-a1-day04-s07",
+   "en": "Mijn zoon is vijf.",
+   "ar": "ابني عمره خمس سنوات.",
+   "bytes": 15405
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "nl-a1-day04-s08",
+   "en": "Mijn dochter gaat naar school.",
+   "ar": "ابنتي تذهب إلى المدرسة.",
+   "bytes": 17325
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "nl-a1-day04-s09",
+   "en": "Wij zijn een kleine familie.",
+   "ar": "نحن عائلة صغيرة.",
+   "bytes": 17901
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "nl-a1-day04-s10",
+   "en": "Ik hou van mijn familie.",
+   "ar": "أحب عائلتي.",
+   "bytes": 14061
+  }
+ ]
+}

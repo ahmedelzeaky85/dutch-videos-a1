@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "nl-a1-day05-s01",
+   "en": "Hoeveel kost dit?",
+   "ar": "كم يكلف هذا؟",
+   "bytes": 12909
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "nl-a1-day05-s02",
+   "en": "Dat is te duur.",
+   "ar": "هذا غالٍ جدًا.",
+   "bytes": 13869
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "nl-a1-day05-s03",
+   "en": "Heeft u een goedkopere?",
+   "ar": "هل لديك أرخص؟",
+   "bytes": 14061
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "nl-a1-day05-s04",
+   "en": "Ik wil graag twee broden.",
+   "ar": "أريد رغيفَي خبز من فضلك.",
+   "bytes": 18285
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "nl-a1-day05-s05",
+   "en": "Waar is de kassa?",
+   "ar": "أين الصندوق؟",
+   "bytes": 13869
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "nl-a1-day05-s06",
+   "en": "Kan ik met kaart betalen?",
+   "ar": "هل يمكنني الدفع بالبطاقة؟",
+   "bytes": 15981
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "nl-a1-day05-s07",
+   "en": "Nee, alleen contant.",
+   "ar": "لا، نقدًا فقط.",
+   "bytes": 17709
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "nl-a1-day05-s08",
+   "en": "Ik neem deze.",
+   "ar": "سآخذ هذا.",
+   "bytes": 11949
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "nl-a1-day05-s09",
+   "en": "Dank u wel.",
+   "ar": "شكرًا جزيلًا.",
+   "bytes": 10029
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "nl-a1-day05-s10",
+   "en": "Fijne dag!",
+   "ar": "يومًا سعيدًا!",
+   "bytes": 10605
+  }
+ ]
+}

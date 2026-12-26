@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "nl-a1-day02-s01",
+   "en": "Nul, een, twee, drie.",
+   "ar": "صفر، واحد، اثنان، ثلاثة.",
+   "bytes": 36141
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "nl-a1-day02-s02",
+   "en": "Vier, vijf, zes, zeven.",
+   "ar": "أربعة، خمسة، ستة، سبعة.",
+   "bytes": 34221
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "nl-a1-day02-s03",
+   "en": "Acht, negen, tien.",
+   "ar": "ثمانية، تسعة، عشرة.",
+   "bytes": 32109
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "nl-a1-day02-s04",
+   "en": "Ik heb twee broers.",
+   "ar": "لدي أخوان.",
+   "bytes": 14829
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "nl-a1-day02-s05",
+   "en": "Zij heeft drie kinderen.",
+   "ar": "لديها ثلاثة أطفال.",
+   "bytes": 15405
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "nl-a1-day02-s06",
+   "en": "Wij zijn met zijn vieren.",
+   "ar": "نحن أربعة.",
+   "bytes": 15981
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "nl-a1-day02-s07",
+   "en": "Dat kost tien euro.",
+   "ar": "هذا يكلف عشرة يورو.",
+   "bytes": 15021
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "nl-a1-day02-s08",
+   "en": "Mijn kamer is nummer negen.",
+   "ar": "غرفتي رقم تسعة.",
+   "bytes": 19245
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "nl-a1-day02-s09",
+   "en": "Ik woon op nummer vijf.",
+   "ar": "أسكن في الرقم خمسة.",
+   "bytes": 15981
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "nl-a1-day02-s10",
+   "en": "Hoeveel is dat?",
+   "ar": "كم هذا؟",
+   "bytes": 11949
+  }
+ ]
+}
