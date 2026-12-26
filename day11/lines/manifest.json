@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "nl-a1-day11-s01",
+   "en": "Ik ga naar de supermarkt.",
+   "ar": "أذهب إلى السوبر ماركت.",
+   "bytes": 15021
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "nl-a1-day11-s02",
+   "en": "Waar staat de melk?",
+   "ar": "أين الحليب؟",
+   "bytes": 13869
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "nl-a1-day11-s03",
+   "en": "Ik zoek brood en eieren.",
+   "ar": "أبحث عن الخبز والبيض.",
+   "bytes": 18861
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "nl-a1-day11-s04",
+   "en": "Hoeveel kost een kilo appels?",
+   "ar": "كم يكلف كيلو التفاح؟",
+   "bytes": 17709
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "nl-a1-day11-s05",
+   "en": "Ik wil graag een zak rijst.",
+   "ar": "أريد كيس أرز من فضلك.",
+   "bytes": 17325
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "nl-a1-day11-s06",
+   "en": "Heeft u vers fruit?",
+   "ar": "هل لديك فاكهة طازجة؟",
+   "bytes": 17325
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "nl-a1-day11-s07",
+   "en": "De winkel is tot acht uur open.",
+   "ar": "المتجر مفتوح حتى الثامنة.",
+   "bytes": 20205
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "nl-a1-day11-s08",
+   "en": "Ik betaal met de pinpas.",
+   "ar": "أدفع بالبطاقة.",
+   "bytes": 17901
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "nl-a1-day11-s09",
+   "en": "Wilt u een tasje?",
+   "ar": "هل تريد كيسًا؟",
+   "bytes": 11565
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "nl-a1-day11-s10",
+   "en": "Tot de volgende keer.",
+   "ar": "إلى المرة القادمة.",
+   "bytes": 12909
+  }
+ ]
+}

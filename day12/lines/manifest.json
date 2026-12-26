@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "nl-a1-day12-s01",
+   "en": "Heeft u een tafel voor twee?",
+   "ar": "هل لديك طاولة لشخصين؟",
+   "bytes": 16749
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "nl-a1-day12-s02",
+   "en": "Mag ik het menu, alstublieft?",
+   "ar": "هل يمكنني القائمة من فضلك؟",
+   "bytes": 18285
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "nl-a1-day12-s03",
+   "en": "Wat raadt u aan?",
+   "ar": "بماذا تنصح؟",
+   "bytes": 13869
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "nl-a1-day12-s04",
+   "en": "Ik neem de soep en de vis.",
+   "ar": "سآخذ الحساء والسمك.",
+   "bytes": 19629
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "nl-a1-day12-s05",
+   "en": "Het is heet.",
+   "ar": "إنه ساخن.",
+   "bytes": 12909
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "nl-a1-day12-s06",
+   "en": "Mag ik wat water?",
+   "ar": "هل يمكنني الحصول على بعض الماء؟",
+   "bytes": 11949
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "nl-a1-day12-s07",
+   "en": "Het smaakt heerlijk.",
+   "ar": "الطعم رائع.",
+   "bytes": 15981
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "nl-a1-day12-s08",
+   "en": "Ik ben vol, dank u.",
+   "ar": "لقد شبعت، شكرًا.",
+   "bytes": 15405
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "nl-a1-day12-s09",
+   "en": "De rekening, alstublieft.",
+   "ar": "الحساب من فضلك.",
+   "bytes": 20589
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "nl-a1-day12-s10",
+   "en": "Kan ik met kaart betalen?",
+   "ar": "هل يمكنني الدفع بالبطاقة؟",
+   "bytes": 15981
+  }
+ ]
+}

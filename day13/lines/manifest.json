@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "nl-a1-day13-s01",
+   "en": "Wat is uw beroep?",
+   "ar": "ما مهنتك؟",
+   "bytes": 12525
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "nl-a1-day13-s02",
+   "en": "Ik ben leraar.",
+   "ar": "أنا مدرس.",
+   "bytes": 12525
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "nl-a1-day13-s03",
+   "en": "Ik werk in een ziekenhuis.",
+   "ar": "أعمل في مستشفى.",
+   "bytes": 16749
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "nl-a1-day13-s04",
+   "en": "Waar werkt u?",
+   "ar": "أين تعمل؟",
+   "bytes": 10029
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "nl-a1-day13-s05",
+   "en": "Ik begin om acht uur.",
+   "ar": "أبدأ في الثامنة.",
+   "bytes": 16749
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "nl-a1-day13-s06",
+   "en": "Ik heb een vergadering.",
+   "ar": "لدي اجتماع.",
+   "bytes": 14445
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "nl-a1-day13-s07",
+   "en": "Mijn collega's zijn aardig.",
+   "ar": "زملائي لطفاء.",
+   "bytes": 17709
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "nl-a1-day13-s08",
+   "en": "Ik zoek een baan.",
+   "ar": "أبحث عن عمل.",
+   "bytes": 11565
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "nl-a1-day13-s09",
+   "en": "Het werk is interessant.",
+   "ar": "العمل مثير للاهتمام.",
+   "bytes": 16365
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "nl-a1-day13-s10",
+   "en": "Ik ben moe na het werk.",
+   "ar": "أنا متعب بعد العمل.",
+   "bytes": 17325
+  }
+ ]
+}
