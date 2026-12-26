@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "nl-a1-day21-s01",
+   "en": "Vrolijk Kerstfeest!",
+   "ar": "عيد ميلاد مجيد!",
+   "bytes": 15789
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "nl-a1-day21-s02",
+   "en": "Gelukkig nieuwjaar!",
+   "ar": "سنة جديدة سعيدة!",
+   "bytes": 15405
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "nl-a1-day21-s03",
+   "en": "We vieren een verjaardag.",
+   "ar": "نحتفل بعيد ميلاد.",
+   "bytes": 19629
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "nl-a1-day21-s04",
+   "en": "Het feest begint om zeven uur.",
+   "ar": "تبدأ الحفلة في السابعة.",
+   "bytes": 19821
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "nl-a1-day21-s05",
+   "en": "Ik heb een cadeau gekocht.",
+   "ar": "اشتريت هدية.",
+   "bytes": 15789
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "nl-a1-day21-s06",
+   "en": "Gefeliciteerd met je verjaardag.",
+   "ar": "تهانينا بعيد ميلادك.",
+   "bytes": 21165
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "nl-a1-day21-s07",
+   "en": "Er is taart en koffie.",
+   "ar": "هناك كعكة وقهوة.",
+   "bytes": 18861
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "nl-a1-day21-s08",
+   "en": "We dansen en zingen.",
+   "ar": "نرقص ونغني.",
+   "bytes": 15405
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "nl-a1-day21-s09",
+   "en": "Kom je ook naar het feest?",
+   "ar": "هل ستأتي إلى الحفلة أيضًا؟",
+   "bytes": 15789
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "nl-a1-day21-s10",
+   "en": "Het was een mooie avond.",
+   "ar": "كان مساءً جميلًا.",
+   "bytes": 17901
+  }
+ ]
+}
