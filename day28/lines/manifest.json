@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "nl-a1-day28-s01",
+   "en": "Waar ga je deze zomer naartoe?",
+   "ar": "إلى أين ستذهب هذا الصيف؟",
+   "bytes": 17325
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "nl-a1-day28-s02",
+   "en": "Wij gaan naar de kust.",
+   "ar": "سنذهب إلى الساحل.",
+   "bytes": 13485
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "nl-a1-day28-s03",
+   "en": "Ik heb een hotel geboekt.",
+   "ar": "حجزت فندقًا.",
+   "bytes": 15405
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "nl-a1-day28-s04",
+   "en": "Hoe lang blijf je daar?",
+   "ar": "كم ستبقى هناك؟",
+   "bytes": 13485
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "nl-a1-day28-s05",
+   "en": "Ik reis met de trein.",
+   "ar": "أسافر بالقطار.",
+   "bytes": 14445
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "nl-a1-day28-s06",
+   "en": "Vergeet je paspoort niet.",
+   "ar": "لا تنسَ جواز سفرك.",
+   "bytes": 15405
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "nl-a1-day28-s07",
+   "en": "De reis duurt vier uur.",
+   "ar": "تستغرق الرحلة أربع ساعات.",
+   "bytes": 17901
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "nl-a1-day28-s08",
+   "en": "Het strand is prachtig.",
+   "ar": "الشاطئ رائع.",
+   "bytes": 17325
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "nl-a1-day28-s09",
+   "en": "Ik stuur je een kaartje.",
+   "ar": "سأرسل لك بطاقة.",
+   "bytes": 14829
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "nl-a1-day28-s10",
+   "en": "Welkom thuis!",
+   "ar": "أهلًا بعودتك!",
+   "bytes": 12525
+  }
+ ]
+}
