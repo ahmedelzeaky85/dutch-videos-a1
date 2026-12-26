@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "nl-a1-day06-s01",
+   "en": "Ik heb honger.",
+   "ar": "أنا جائع.",
+   "bytes": 11565
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "nl-a1-day06-s02",
+   "en": "Ik heb dorst.",
+   "ar": "أنا عطشان.",
+   "bytes": 11949
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "nl-a1-day06-s03",
+   "en": "Wat wilt u drinken?",
+   "ar": "ماذا تريد أن تشرب؟",
+   "bytes": 12909
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "nl-a1-day06-s04",
+   "en": "Een kop koffie, graag.",
+   "ar": "فنجان قهوة من فضلك.",
+   "bytes": 15405
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "nl-a1-day06-s05",
+   "en": "Ik eet graag brood met kaas.",
+   "ar": "أحب أكل الخبز بالجبن.",
+   "bytes": 21165
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "nl-a1-day06-s06",
+   "en": "Het eten is lekker.",
+   "ar": "الطعام لذيذ.",
+   "bytes": 16365
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "nl-a1-day06-s07",
+   "en": "Ik eet geen vlees.",
+   "ar": "لا آكل اللحم.",
+   "bytes": 13869
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "nl-a1-day06-s08",
+   "en": "De rekening, alstublieft.",
+   "ar": "الحساب من فضلك.",
+   "bytes": 17709
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "nl-a1-day06-s09",
+   "en": "Eet smakelijk!",
+   "ar": "بالهناء والشفاء!",
+   "bytes": 11565
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "nl-a1-day06-s10",
+   "en": "Ik drink water, dank je.",
+   "ar": "أشرب ماءً، شكرًا.",
+   "bytes": 15789
+  }
+ ]
+}

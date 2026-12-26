@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "nl-a1-day09-s01",
+   "en": "Waar is het station?",
+   "ar": "أين المحطة؟",
+   "bytes": 13101
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "nl-a1-day09-s02",
+   "en": "Ik wil een kaartje naar Utrecht.",
+   "ar": "أريد تذكرة إلى أوترخت.",
+   "bytes": 19821
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "nl-a1-day09-s03",
+   "en": "Hoeveel kost een retourtje?",
+   "ar": "كم تكلفة تذكرة ذهاب وعودة؟",
+   "bytes": 15405
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "nl-a1-day09-s04",
+   "en": "De trein vertrekt om tien uur.",
+   "ar": "يغادر القطار في العاشرة.",
+   "bytes": 19821
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "nl-a1-day09-s05",
+   "en": "Op welk spoor?",
+   "ar": "على أي رصيف؟",
+   "bytes": 13101
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "nl-a1-day09-s06",
+   "en": "De trein heeft vertraging.",
+   "ar": "القطار متأخر.",
+   "bytes": 18669
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "nl-a1-day09-s07",
+   "en": "Mag ik uw kaartje zien?",
+   "ar": "هل يمكنني رؤية تذكرتك؟",
+   "bytes": 14445
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "nl-a1-day09-s08",
+   "en": "Ik stap uit in Utrecht.",
+   "ar": "أنزل في أوترخت.",
+   "bytes": 17901
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "nl-a1-day09-s09",
+   "en": "Is deze plek vrij?",
+   "ar": "هل هذا المقعد فارغ؟",
+   "bytes": 13869
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "nl-a1-day09-s10",
+   "en": "Goede reis!",
+   "ar": "رحلة سعيدة!",
+   "bytes": 10989
+  }
+ ]
+}
