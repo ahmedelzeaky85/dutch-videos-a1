@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep04-line001.mp3",
+   "sentence_id": "nl-prep-day04-s01",
+   "en": "De A is kort in pak en lang in naam.",
+   "ar": "حرف A قصير في pak (بدلة) وطويل في naam (اسم).",
+   "bytes": 36141
+  },
+  {
+   "line": 2,
+   "file": "prep04-line002.mp3",
+   "sentence_id": "nl-prep-day04-s02",
+   "en": "De E is kort in bed en lang in been.",
+   "ar": "حرف E قصير في bed (سرير) وطويل في been (ساق).",
+   "bytes": 45165
+  },
+  {
+   "line": 3,
+   "file": "prep04-line003.mp3",
+   "sentence_id": "nl-prep-day04-s03",
+   "en": "De O is kort in pot en lang in boot.",
+   "ar": "حرف O قصير في pot (قدر) وطويل في boot (قارب).",
+   "bytes": 36525
+  },
+  {
+   "line": 4,
+   "file": "prep04-line004.mp3",
+   "sentence_id": "nl-prep-day04-s04",
+   "en": "De U is kort in bus en lang in uur.",
+   "ar": "حرف U قصير في bus (حافلة) وطويل في uur (ساعة).",
+   "bytes": 38829
+  },
+  {
+   "line": 5,
+   "file": "prep04-line005.mp3",
+   "sentence_id": "nl-prep-day04-s05",
+   "en": "De OE klinkt als een donkere O, zoals in boek.",
+   "ar": "حرفا OE يُنطقان كـ O غامقة، كما في boek (كتاب).",
+   "bytes": 44589
+  },
+  {
+   "line": 6,
+   "file": "prep04-line006.mp3",
+   "sentence_id": "nl-prep-day04-s06",
+   "en": "De UI, zoals in huis.",
+   "ar": "حرفا UI، كما في huis (بيت).",
+   "bytes": 27309
+  },
+  {
+   "line": 7,
+   "file": "prep04-line007.mp3",
+   "sentence_id": "nl-prep-day04-s07",
+   "en": "De EU, zoals in deur.",
+   "ar": "حرفا EU، كما في deur (باب).",
+   "bytes": 24045
+  },
+  {
+   "line": 8,
+   "file": "prep04-line008.mp3",
+   "sentence_id": "nl-prep-day04-s08",
+   "en": "De G en de CH klinken hetzelfde, zoals in goed en acht.",
+   "ar": "حرف G و CH بالصوت نفسه، كما في goed (جيد) و acht (ثمانية).",
+   "bytes": 56109
+  },
+  {
+   "line": 9,
+   "file": "prep04-line009.mp3",
+   "sentence_id": "nl-prep-day04-s09",
+   "en": "De SCH, zoals in school.",
+   "ar": "حرفا SCH، كما في school (مدرسة).",
+   "bytes": 31725
+  },
+  {
+   "line": 10,
+   "file": "prep04-line010.mp3",
+   "sentence_id": "nl-prep-day04-s10",
+   "en": "De R aan het einde van een woord, zoals in water.",
+   "ar": "حرف R في آخر الكلمة، كما في water (ماء).",
+   "bytes": 37101
+  }
+ ]
+}

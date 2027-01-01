@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep09-line001.mp3",
+   "sentence_id": "nl-prep-day09-s01",
+   "en": "Hallo, hoe gaat het?",
+   "ar": "مرحبًا، كيف حالك؟",
+   "bytes": 16941
+  },
+  {
+   "line": 2,
+   "file": "prep09-line002.mp3",
+   "sentence_id": "nl-prep-day09-s02",
+   "en": "Goed, dank je.",
+   "ar": "بخير، شكرًا.",
+   "bytes": 13101
+  },
+  {
+   "line": 3,
+   "file": "prep09-line003.mp3",
+   "sentence_id": "nl-prep-day09-s03",
+   "en": "Goedemorgen.",
+   "ar": "صباح الخير.",
+   "bytes": 12525
+  },
+  {
+   "line": 4,
+   "file": "prep09-line004.mp3",
+   "sentence_id": "nl-prep-day09-s04",
+   "en": "Goedenavond.",
+   "ar": "مساء الخير.",
+   "bytes": 12525
+  },
+  {
+   "line": 5,
+   "file": "prep09-line005.mp3",
+   "sentence_id": "nl-prep-day09-s05",
+   "en": "Alstublieft.",
+   "ar": "من فضلك.",
+   "bytes": 11565
+  },
+  {
+   "line": 6,
+   "file": "prep09-line006.mp3",
+   "sentence_id": "nl-prep-day09-s06",
+   "en": "Dank u wel.",
+   "ar": "شكرًا جزيلًا.",
+   "bytes": 11565
+  },
+  {
+   "line": 7,
+   "file": "prep09-line007.mp3",
+   "sentence_id": "nl-prep-day09-s07",
+   "en": "Sorry, ik begrijp het niet.",
+   "ar": "عفوًا، أنا لا أفهم.",
+   "bytes": 20781
+  },
+  {
+   "line": 8,
+   "file": "prep09-line008.mp3",
+   "sentence_id": "nl-prep-day09-s08",
+   "en": "Spreekt u Engels?",
+   "ar": "هل تتحدث الإنجليزية؟",
+   "bytes": 16941
+  },
+  {
+   "line": 9,
+   "file": "prep09-line009.mp3",
+   "sentence_id": "nl-prep-day09-s09",
+   "en": "Tot ziens.",
+   "ar": "إلى اللقاء.",
+   "bytes": 10029
+  },
+  {
+   "line": 10,
+   "file": "prep09-line010.mp3",
+   "sentence_id": "nl-prep-day09-s10",
+   "en": "Fijne dag.",
+   "ar": "يومًا سعيدًا.",
+   "bytes": 12909
+  }
+ ]
+}

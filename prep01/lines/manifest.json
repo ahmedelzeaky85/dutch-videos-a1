@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep01-line001.mp3",
+   "sentence_id": "nl-prep-day01-s01",
+   "en": "De letter A, zoals in appel.",
+   "ar": "الحرف A، كما في appel (تفاحة).",
+   "bytes": 32109
+  },
+  {
+   "line": 2,
+   "file": "prep01-line002.mp3",
+   "sentence_id": "nl-prep-day01-s02",
+   "en": "De letter B, zoals in brood.",
+   "ar": "الحرف B، كما في brood (خبز).",
+   "bytes": 29229
+  },
+  {
+   "line": 3,
+   "file": "prep01-line003.mp3",
+   "sentence_id": "nl-prep-day01-s03",
+   "en": "De letter C, zoals in computer.",
+   "ar": "الحرف C، كما في computer (حاسوب).",
+   "bytes": 29805
+  },
+  {
+   "line": 4,
+   "file": "prep01-line004.mp3",
+   "sentence_id": "nl-prep-day01-s04",
+   "en": "De letter D, zoals in deur.",
+   "ar": "الحرف D، كما في deur (باب).",
+   "bytes": 30189
+  },
+  {
+   "line": 5,
+   "file": "prep01-line005.mp3",
+   "sentence_id": "nl-prep-day01-s05",
+   "en": "De letter E, zoals in eten.",
+   "ar": "الحرف E، كما في eten (طعام).",
+   "bytes": 31149
+  },
+  {
+   "line": 6,
+   "file": "prep01-line006.mp3",
+   "sentence_id": "nl-prep-day01-s06",
+   "en": "De letter F, zoals in fiets.",
+   "ar": "الحرف F، كما في fiets (دراجة).",
+   "bytes": 31149
+  },
+  {
+   "line": 7,
+   "file": "prep01-line007.mp3",
+   "sentence_id": "nl-prep-day01-s07",
+   "en": "De letter G, zoals in goed.",
+   "ar": "الحرف G، كما في goed (جيد).",
+   "bytes": 28461
+  },
+  {
+   "line": 8,
+   "file": "prep01-line008.mp3",
+   "sentence_id": "nl-prep-day01-s08",
+   "en": "De letter H, zoals in huis.",
+   "ar": "الحرف H، كما في huis (بيت).",
+   "bytes": 25965
+  },
+  {
+   "line": 9,
+   "file": "prep01-line009.mp3",
+   "sentence_id": "nl-prep-day01-s09",
+   "en": "De letter I, zoals in ik.",
+   "ar": "الحرف I، كما في ik (أنا).",
+   "bytes": 25389
+  },
+  {
+   "line": 10,
+   "file": "prep01-line010.mp3",
+   "sentence_id": "nl-prep-day01-s10",
+   "en": "De letter J, zoals in jas.",
+   "ar": "الحرف J، كما في jas (معطف).",
+   "bytes": 29229
+  }
+ ]
+}

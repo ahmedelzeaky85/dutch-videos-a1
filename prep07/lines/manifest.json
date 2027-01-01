@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep07-line001.mp3",
+   "sentence_id": "nl-prep-day07-s01",
+   "en": "De appel is rood.",
+   "ar": "التفاحة حمراء.",
+   "bytes": 17901
+  },
+  {
+   "line": 2,
+   "file": "prep07-line002.mp3",
+   "sentence_id": "nl-prep-day07-s02",
+   "en": "De lucht is blauw.",
+   "ar": "السماء زرقاء.",
+   "bytes": 18285
+  },
+  {
+   "line": 3,
+   "file": "prep07-line003.mp3",
+   "sentence_id": "nl-prep-day07-s03",
+   "en": "Het gras is groen.",
+   "ar": "العشب أخضر.",
+   "bytes": 19245
+  },
+  {
+   "line": 4,
+   "file": "prep07-line004.mp3",
+   "sentence_id": "nl-prep-day07-s04",
+   "en": "De zon is geel.",
+   "ar": "الشمس صفراء.",
+   "bytes": 17901
+  },
+  {
+   "line": 5,
+   "file": "prep07-line005.mp3",
+   "sentence_id": "nl-prep-day07-s05",
+   "en": "De koffie is zwart.",
+   "ar": "القهوة سوداء.",
+   "bytes": 17325
+  },
+  {
+   "line": 6,
+   "file": "prep07-line006.mp3",
+   "sentence_id": "nl-prep-day07-s06",
+   "en": "Het brood is wit.",
+   "ar": "الخبز أبيض.",
+   "bytes": 16749
+  },
+  {
+   "line": 7,
+   "file": "prep07-line007.mp3",
+   "sentence_id": "nl-prep-day07-s07",
+   "en": "Mijn jas is grijs.",
+   "ar": "معطفي رمادي.",
+   "bytes": 18669
+  },
+  {
+   "line": 8,
+   "file": "prep07-line008.mp3",
+   "sentence_id": "nl-prep-day07-s08",
+   "en": "De tafel is bruin.",
+   "ar": "الطاولة بنية.",
+   "bytes": 19629
+  },
+  {
+   "line": 9,
+   "file": "prep07-line009.mp3",
+   "sentence_id": "nl-prep-day07-s09",
+   "en": "De sinaasappel is oranje.",
+   "ar": "البرتقالة برتقالية.",
+   "bytes": 22125
+  },
+  {
+   "line": 10,
+   "file": "prep07-line010.mp3",
+   "sentence_id": "nl-prep-day07-s10",
+   "en": "Welke kleur vind je mooi?",
+   "ar": "أي لون يعجبك؟",
+   "bytes": 16365
+  }
+ ]
+}

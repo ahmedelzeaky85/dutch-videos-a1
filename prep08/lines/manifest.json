@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep08-line001.mp3",
+   "sentence_id": "nl-prep-day08-s01",
+   "en": "Maandag, dinsdag, woensdag.",
+   "ar": "الاثنين، الثلاثاء، الأربعاء.",
+   "bytes": 30381
+  },
+  {
+   "line": 2,
+   "file": "prep08-line002.mp3",
+   "sentence_id": "nl-prep-day08-s02",
+   "en": "Donderdag, vrijdag, zaterdag.",
+   "ar": "الخميس، الجمعة، السبت.",
+   "bytes": 35565
+  },
+  {
+   "line": 3,
+   "file": "prep08-line003.mp3",
+   "sentence_id": "nl-prep-day08-s03",
+   "en": "Zondag is de laatste dag.",
+   "ar": "الأحد هو آخر يوم.",
+   "bytes": 22125
+  },
+  {
+   "line": 4,
+   "file": "prep08-line004.mp3",
+   "sentence_id": "nl-prep-day08-s04",
+   "en": "Vandaag is het maandag.",
+   "ar": "اليوم هو الاثنين.",
+   "bytes": 18669
+  },
+  {
+   "line": 5,
+   "file": "prep08-line005.mp3",
+   "sentence_id": "nl-prep-day08-s05",
+   "en": "Morgen is het dinsdag.",
+   "ar": "غدًا هو الثلاثاء.",
+   "bytes": 21741
+  },
+  {
+   "line": 6,
+   "file": "prep08-line006.mp3",
+   "sentence_id": "nl-prep-day08-s06",
+   "en": "Ik werk op maandag en dinsdag.",
+   "ar": "أعمل يومي الاثنين والثلاثاء.",
+   "bytes": 23085
+  },
+  {
+   "line": 7,
+   "file": "prep08-line007.mp3",
+   "sentence_id": "nl-prep-day08-s07",
+   "en": "In het weekend ben ik vrij.",
+   "ar": "في عطلة نهاية الأسبوع أكون متفرغًا.",
+   "bytes": 16365
+  },
+  {
+   "line": 8,
+   "file": "prep08-line008.mp3",
+   "sentence_id": "nl-prep-day08-s08",
+   "en": "Welke dag is het vandaag?",
+   "ar": "ما هو اليوم؟",
+   "bytes": 18669
+  },
+  {
+   "line": 9,
+   "file": "prep08-line009.mp3",
+   "sentence_id": "nl-prep-day08-s09",
+   "en": "De les is op woensdag.",
+   "ar": "الدرس يوم الأربعاء.",
+   "bytes": 17901
+  },
+  {
+   "line": 10,
+   "file": "prep08-line010.mp3",
+   "sentence_id": "nl-prep-day08-s10",
+   "en": "Tot volgende week.",
+   "ar": "إلى الأسبوع القادم.",
+   "bytes": 13485
+  }
+ ]
+}

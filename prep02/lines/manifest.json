@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep02-line001.mp3",
+   "sentence_id": "nl-prep-day02-s01",
+   "en": "De letter K, zoals in koffie.",
+   "ar": "الحرف K، كما في koffie (قهوة).",
+   "bytes": 28269
+  },
+  {
+   "line": 2,
+   "file": "prep02-line002.mp3",
+   "sentence_id": "nl-prep-day02-s02",
+   "en": "De letter L, zoals in lamp.",
+   "ar": "الحرف L، كما في lamp (مصباح).",
+   "bytes": 31725
+  },
+  {
+   "line": 3,
+   "file": "prep02-line003.mp3",
+   "sentence_id": "nl-prep-day02-s03",
+   "en": "De letter M, zoals in melk.",
+   "ar": "الحرف M، كما في melk (حليب).",
+   "bytes": 30189
+  },
+  {
+   "line": 4,
+   "file": "prep02-line004.mp3",
+   "sentence_id": "nl-prep-day02-s04",
+   "en": "De letter N, zoals in nacht.",
+   "ar": "الحرف N، كما في nacht (ليل).",
+   "bytes": 28845
+  },
+  {
+   "line": 5,
+   "file": "prep02-line005.mp3",
+   "sentence_id": "nl-prep-day02-s05",
+   "en": "De letter O, zoals in oog.",
+   "ar": "الحرف O، كما في oog (عين).",
+   "bytes": 34605
+  },
+  {
+   "line": 6,
+   "file": "prep02-line006.mp3",
+   "sentence_id": "nl-prep-day02-s06",
+   "en": "De letter P, zoals in pen.",
+   "ar": "الحرف P، كما في pen (قلم).",
+   "bytes": 28845
+  },
+  {
+   "line": 7,
+   "file": "prep02-line007.mp3",
+   "sentence_id": "nl-prep-day02-s07",
+   "en": "De letter Q, zoals in quiz.",
+   "ar": "الحرف Q، كما في quiz (اختبار).",
+   "bytes": 25965
+  },
+  {
+   "line": 8,
+   "file": "prep02-line008.mp3",
+   "sentence_id": "nl-prep-day02-s08",
+   "en": "De letter R, zoals in raam.",
+   "ar": "الحرف R، كما في raam (نافذة).",
+   "bytes": 33069
+  },
+  {
+   "line": 9,
+   "file": "prep02-line009.mp3",
+   "sentence_id": "nl-prep-day02-s09",
+   "en": "De letter S, zoals in school.",
+   "ar": "الحرف S، كما في school (مدرسة).",
+   "bytes": 32301
+  },
+  {
+   "line": 10,
+   "file": "prep02-line010.mp3",
+   "sentence_id": "nl-prep-day02-s10",
+   "en": "De letter T, zoals in tafel.",
+   "ar": "الحرف T، كما في tafel (طاولة).",
+   "bytes": 30189
+  }
+ ]
+}
